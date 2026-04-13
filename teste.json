@@ -1,0 +1,78 @@
+{
+    "TIPORESCISAO": {
+        "CODIGO": "01",
+        "DESCRICAO": "DISPENSA S/JUSTA CAUSA - INDEN"
+    },
+    {
+        "CODIGO": "02",
+        "DESCRICAO": "DISPENSA S/JUSTA CAUSA - TRABA"
+    },
+    {
+        "CODIGO": "03",
+        "DESCRICAO": "PEDIDO DEMISSAO - TRABALHADO  "
+    },
+    {
+        "CODIGO": "04",
+        "DESCRICAO": "PEDIDO DEMISSAO - DESCONTADO  "
+    },
+    {
+        "CODIGO": "05",
+        "DESCRICAO": "PEDIDO DEMISSAO - DISP. AVISO "
+    },
+    {
+        "CODIGO": "06",
+        "DESCRICAO": "RESCISAO POR TERMINO CONTRATO "
+    },
+    {
+        "CODIGO": "07",
+        "DESCRICAO": "RES ANTEC CONT EXP EMPREGADOR "
+    },
+    {
+        "CODIGO": "08",
+        "DESCRICAO": "TERMINO CONTRATO EXPERIENCIA  "
+    },
+    {
+        "CODIGO": "09",
+        "DESCRICAO": "DISPENSA - TERMINO CONT. DETER"
+    },
+    {
+        "CODIGO": "10",
+        "DESCRICAO": "PEDIDO - TERMINO CONT. DETER  "
+    },
+    {
+        "CODIGO": "11",
+        "DESCRICAO": "RESC FALECIMENTO EMPREGADO    "
+    },
+    {
+        "CODIGO": "12",
+        "DESCRICAO": "DISPENSA COM JUSTA CAUSA      "
+    },
+    {
+        "CODIGO": "13",
+        "DESCRICAO": "PEDIDO DEMISSAO C/ JUSTA CAUSA"
+    },
+    {
+        "CODIGO": "14",
+        "DESCRICAO": "APOSENTADORIA POR IDADE - COMP"
+    },
+    {
+        "CODIGO": "15",
+        "DESCRICAO": "ACORDO EMPREGADO E EMPREGADOR "
+    },
+    {
+        "CODIGO": "16",
+        "DESCRICAO": "RES ANTEC CONT EXP EMPREGADO  "
+    },
+    {
+        "CODIGO": "17",
+        "DESCRICAO": "PEDIDO DEMISSAO ESTAGIO       "
+    },
+    {
+        "CODIGO": "18",
+        "DESCRICAO": "TERMINO CONTRATO ESTAGIO      "
+    },
+    {
+        "CODIGO": "19",
+        "DESCRICAO": "RESCISAO ACORDO JUDICIAL      "
+    },
+}

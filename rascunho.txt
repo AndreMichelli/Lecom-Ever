@@ -1,0 +1,38 @@
+# CLT_DESLOCAMENTO-v2.docx (contrato CLT, não necessita de CNH e com VT) 
+# TIPO_CONTRAT = "CLT" && NECESSITA_CNH = "Não" && PAGAMENTO_LOCOM = "VT"
+
+Form.fields("TIPO_CONTRAT").value("CLT").apply();
+Form.fields("NECESSITA_CNH").value("Nâo").apply();
+Form.fields("PAGAMENTO_LOCOM").value("VT").apply();
+
+# CLT_GESTAO v6.docx (atrelado ao cargo) 
+# TIPO_CONTRAT = "CLT" && CARGO_LIDERANCA = Sim
+
+Form.fields("TIPO_CONTRAT").value("CLT").apply();
+Form.fields("CARGO_LIDERANCA").value("Sim").apply();
+
+# CLT_KM-v2.5.docx (necessita CNH e não for gestão)
+# NECESSITA_CNH = "Sim" && CARGO_LIDERANCA != Sim
+
+Form.fields("TIPO_CONTRAT").value("CLT").apply();
+Form.fields("CARGO_LIDERANCA").value("Sim").apply();
+
+# TEMP_DESLOCAMENTO_4.docx (contrato temporário, não necessita de CNH e com VT) 
+# TIPO_CONTRAT != "CLT" && NECESSITA_CNH = "Não" && PAGAMENTO_LOCOM = "VT"
+
+Form.fields("TIPO_CONTRAT").value("PJ").apply();
+Form.fields("NECESSITA_CNH").value("Nâo").apply();
+Form.fields("PAGAMENTO_LOCOM").value("VT").apply();
+
+# TEMP_GESTAO_V02.docx (contrato temporário atrelado ao cargo)
+# TIPO_CONTRAT != "CLT" && CARGO_LIDERANCA = Sim
+
+Form.fields("TIPO_CONTRAT").value("PJ").apply();
+Form.fields("CARGO_LIDERANCA").value("Sim").apply();
+
+# TEMP_KM_V11.docx (contrato temporário, necessita CNH e não for gestão) 
+# TIPO_CONTRAT != "CLT" && NECESSITA_CNH = "Sim" && CARGO_LIDERANCA != Sim
+
+Form.fields("TIPO_CONTRAT").value("PJ").apply();
+Form.fields("NECESSITA_CNH").value("Sim").apply();
+Form.fields("CARGO_LIDERANCA").value("Não").apply();

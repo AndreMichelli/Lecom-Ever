@@ -1,0 +1,77 @@
+token gil lab -> ZvTSX4etgKDuJzDwxzTS (token-andre)
+token lecom andre -> JDV30JWpLXRr3KRY70VF4K09hrOVZ0aQ
+
+=========================================================================================================================
+
+--> opções motivo de desligamento
+\/ independente se é empresa ou não, casos isolados
+\/ motivado pelo funcionário
+    $MOTIVO_DESLIGAMENTO = "Pedido de demissão com aviso prévio cumprido" | cod => 03
+    $MOTIVO_DESLIGAMENTO = "Pedido de demissão sem cumprir aviso prévio" | cod => 04
+    $MOTIVO_DESLIGAMENTO = "Pedido de demissão do contrato determinado" | cod => 10 | sem aviso prévio e sem exame demissional
+    $MOTIVO_DESLIGAMENTO = "Recisão antecipada motivada pelo funcionário" | cod => 16
+
+\/ motivado pelo empregador
+    $MOTIVO_DESLIGAMENTO != "Termino de contrato de experiência" | cod => 08
+    $MOTIVO_DESLIGAMENTO = "Término de contrato temporário" | cod => 06 | sem aviso prévio e sem exame demissional
+    $MOTIVO_DESLIGAMENTO = "Dispensa - Término de contrato determinado" | cod => 09 | sem aviso prévio e sem exame demissional
+    $MOTIVO_DESLIGAMENTO = "Motivado pelo empregador com aviso prévio cumprido" | cod => 02
+    $MOTIVO_DESLIGAMENTO = "Motivado pelo empregador com aviso prévio indenizado" | cod => 01
+    $MOTIVO_DESLIGAMENTO = "Justa causa" | cod => 12
+    $MOTIVO_DESLIGAMENTO = "Abandono de emprego" | cod => 12
+    $MOTIVO_DESLIGAMENTO = "Recisão antecipada motivada pela empresa" | cod => 07
+
+-> opções de REPOSICAO_VAGA
+    $REPOSICAO_VAGA = "Sim"
+    $REPOSICAO_VAGA = "Não"
+
+-> opções de EPIs
+    $TODOS_EPIS_DEVOLVIDOS = "Não"
+    $TODOS_EPIS_DEVOLVIDOS = "Sim"
+
+-> opções de desligamento agendado
+    $DESLIGAMENTO_AGENDADO = "Imediato" <- não
+    $DESLIGAMENTO_AGENDADO = "Agendado" <- Sim
+
+-> tipo contrato
+$TIPO_CONTRATO = "Total provisionado"
+
+-> rascunho de roteamento
+
+$MOTIVO_DESLIGAMENTO != "Motivado pelo Funcionário com aviso prévio cumprido" && $MOTIVO_DESLIGAMENTO != "Motivado pelo funcionário, com aviso prévio indenizado" &&
+
+$MOTIVO_DESLIGAMENTO != "Motivado pelo empregador com aviso prévio cumprido" && $MOTIVO_DESLIGAMENTO != "Motivado pelo empregador com aviso prévio indenizado" && $MOTIVO_DESLIGAMENTO != "Justa causa" && 
+
+$DESLIGAMENTO_AGENDADO = "Imediato" && $REPOSICAO_VAGA = "Sim" && $TODOS_EPIS_DEVOLVIDOS = "Não"
+
+$MOTIVO_DESLIGAMENTO == "Termino de contrato de experiência"
+$MOTIVO_DESLIGAMENTO != "Termino de contrato de experiência" && $MOTIVO_DESLIGAMENTO != "Recisão antecipada motivada pela empresa" &&
+$MOTIVO_DESLIGAMENTO != "Termino de contrato de experiência" && $MOTIVO_DESLIGAMENTO != "Recisão antecipada motivada pelo funcionário" && 
+
+
+$MOTIVO_DESLIGAMENTO != "Motivado pelo Funcionário com aviso prévio cumprido" && $MOTIVO_DESLIGAMENTO != "Motivado pelo funcionário, com aviso prévio indenizado" &&
+$MOTIVO_DESLIGAMENTO != "Motivado pelo empregador com aviso prévio cumprido" && 
+$MOTIVO_DESLIGAMENTO != "Motivado pelo empregador com aviso prévio indenizado" && 
+$MOTIVO_DESLIGAMENTO != "Justa causa" && 
+$MOTIVO_DESLIGAMENTO != "Abandono de emprego" 
+
+=========================================================================================================================
+
+TESTES DOCUMENTOS:
+Motivado pelo empregador com aviso prévio cumprido -> 2065 ok
+
+Motivado pelo empregador com aviso prévio indenizado -> 2066  ok
+
+justa causa -> 2067 ok
+
+Termino de contrato de experiência -> 2068 ok
+
+Recisão antecipada motivada pela empresa -> 2069 ok
+
+Término de contrato temporário -> 2070 ok
+
+Dispensa - Término de contrato determinado -> 2071 ok
+
+isaias.antonio.oliveira
+lecom
+
